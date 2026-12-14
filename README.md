@@ -54,4 +54,4 @@ This is a command line tool, not a web app, so it has no Deploy button. Browse t
 
 ## Credit
 
-Built by CMO Partners. **Used in:** Badstueshop.
+Built by CMO Partners. **Used in:** [Badstueshop](https://badstueshop.no/).
