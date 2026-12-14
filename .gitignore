@@ -1,0 +1,7 @@
+.env
+*.mp3
+__pycache__
+node_modules/
+.env.*
+!.env.example
+.DS_Store

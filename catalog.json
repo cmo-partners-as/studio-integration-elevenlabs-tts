@@ -1,0 +1,14 @@
+{
+  "slug": "elevenlabs-tts",
+  "name": "ElevenLabs text to speech",
+  "category": "ai",
+  "summary": "List ElevenLabs voices and turn text into an mp3 in Norwegian or Ukrainian with eleven_multilingual_v2. Python, no deps.",
+  "usedIn": [
+    "Badstueshop"
+  ],
+  "language": "Python",
+  "needs": [
+    "ELEVENLABS_API_KEY"
+  ],
+  "deployable": false
+}
